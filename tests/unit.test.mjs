@@ -81,3 +81,9 @@ test("links between documents work", () => {
   for (const f of files) for (const [, l] of fs.readFileSync(path.join(ROOT, f), "utf8").matchAll(/\]\((?!https?:|#|mailto:)([^)#\s]+)/g)) assert.ok(fs.existsSync(path.resolve(ROOT, path.dirname(f), l)), `${f} → ${l}`);
 });
 test("every pose, face, set, mood, prop and effect is documented", () => { const text = fs.readdirSync(path.join(ROOT, "docs")).map((f) => (f.endsWith(".md") ? fs.readFileSync(path.join(ROOT, "docs", f), "utf8") : "")).join("\n"); for (const k of ["pose", "face", "set", "mood", "prop", "effect"]) for (const n of KNOWN[k]) assert.ok(text.includes("`" + n + "`"), `${k} "${n}" has no documentation`); });
+
+test("camera keys can hold their own values for wide pictures", async () => {
+  const { solveCamera } = await import("../engine/camera.js"), key = { on: [0, 1, 0], size: 1, wide: { size: 2 } }, at = (aspect) => solveCamera(key, { actors: {}, facing: {}, aspect }).dist;
+  assert.ok(Math.abs(at(16 / 9) / solveCamera({ ...key, wide: null }, { actors: {}, facing: {}, aspect: 16 / 9 }).dist - 2) < 1e-9);
+  assert.equal(at(9 / 16), solveCamera({ on: [0, 1, 0], size: 1 }, { actors: {}, facing: {}, aspect: 9 / 16 }).dist);
+});

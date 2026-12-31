@@ -8,7 +8,7 @@ First public version, 1.0.0.
 
 ### Added
 
-- Animation engine on Three.js: block characters, stone giants and shades; 34 poses, 10 faces, 5 sets, 6 moods, 14 effects; framing by subject for vertical, wide and square films; slow motion, focus blur, motion blur, glow and word captions
+- Animation engine on Three.js: block characters, stone giants and shades; 34 poses, 10 faces, 5 sets, 6 moods, 14 effects; framing by subject for vertical, wide and square films; slow motion, focus blur, motion blur, glow and word captions; optional `wide` values per camera key
 - Film file format with validation and spelling suggestions
 - Contact sheet and live preview with automatic detection of hidden subjects and speakers outside the picture
 - Renderer that works in pieces: parallel browsers, continues after a stop, redraws only changed shots

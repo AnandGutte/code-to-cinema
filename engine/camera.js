@@ -9,9 +9,11 @@ const AIM = { extreme: "head", close: "head", medium: "chest", cowboy: "chest" }
  * A camera key says what to look at and how, not where the camera stands:
  *   { t, on: "hero", size: "close", yaw: 20, pitch: -8, side: 0, up: 0, roll: 0, lens: 35 }
  * yaw 0 is in front of the subject, 90 its left side, 180 behind. pitch < 0 looks up from below.
+ * `wide: { … }` replaces single values in wide and square films, for example { wide: { size: 1.2 } }.
  * The distance follows from size, lens and picture format, so one film works upright and wide.
  */
-export function solveCamera(key, { actors, facing, aspect }) {
+export function solveCamera(raw, { actors, facing, aspect }) {
+  const key = aspect >= 1 && raw.wide ? { ...raw, ...raw.wide } : raw;
   const size = typeof key.size === "number" ? key.size : sizes[key.size ?? "medium"];
   if (!size) throw Error(`unknown shot size "${key.size}"`);
   let target = new THREE.Vector3(), height = key.height ?? 2, base = 0;

@@ -49,7 +49,7 @@ export default {
 - `pitch`: below 0 the camera stands low and looks up
 - `side`, `up`: move the subject out of the centre, in parts of the picture
 
-The distance follows from size, lens and format, so the same film works upright and wide.
+The distance follows from size, lens and format, so the same film works upright and wide. Where the wide picture needs another framing, add `wide: { size: 1.2 }` to the key: it replaces single values in wide and square films only.
 
 ## Actor in a shot
 
