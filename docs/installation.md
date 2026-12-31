@@ -4,7 +4,7 @@ You need about ten minutes and roughly 200 MB.
 
 | Program | Why | Get it |
 |---|---|---|
-| Node.js 20 or newer | runs the tools | https://nodejs.org |
+| Node.js 22.12 or newer (20 also works, npm then prints warnings) | runs the tools | https://nodejs.org |
 | FFmpeg | makes the video file | Windows `winget install Gyan.FFmpeg`, macOS `brew install ffmpeg`, Linux `sudo apt install ffmpeg` |
 | Chrome, Edge or Chromium | draws the pictures | probably installed already, or `node c2c.mjs setup --browser` |
 | Claude Code | writes the films with you | https://claude.com/claude-code (needs a paid Claude plan or API account) |

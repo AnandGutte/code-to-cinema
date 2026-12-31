@@ -14,7 +14,7 @@ About ten minutes and 200 MB. You need:
 
 | Program | Get it |
 |---|---|
-| [Node.js](https://nodejs.org) 20 or newer | nodejs.org |
+| [Node.js](https://nodejs.org) 22.12 or newer | nodejs.org. Node.js 20 also works, npm then prints warnings |
 | FFmpeg | Windows `winget install Gyan.FFmpeg`, macOS `brew install ffmpeg`, Linux `sudo apt install ffmpeg` |
 | Chrome, Edge or Chromium | probably installed already, or `node c2c.mjs setup --browser` |
 | [Claude Code](https://claude.com/claude-code) | needs a paid Claude plan or an API account. The tools also work without it, you then write the film file yourself |
@@ -119,7 +119,7 @@ Cost: the engine and its sound are free. Claude Code needs a paid plan or API us
 
 - A block style with simple hands. No lip shapes, cloth simulation or water
 - Claude's first version of a film needs a few rounds of repair. Checks measure files, they do not judge a story
-- Tested on Windows 11. macOS and Linux are prepared but not tested yet, see [docs/platforms.md](docs/platforms.md)
+- Rendering is tested on Windows 11. On Linux only the unit tests have run, macOS is prepared but not tested, see [docs/platforms.md](docs/platforms.md)
 - Without a graphics card it works, but slowly
 
 ## Documentation

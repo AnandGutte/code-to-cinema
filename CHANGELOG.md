@@ -4,7 +4,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), ver
 
 ## [Unreleased]
 
-First public version, 1.0.0.
+## [1.0.0] - 2026-12-31
+
+First public version.
 
 ### Added
 
@@ -16,3 +18,6 @@ First public version, 1.0.0.
 - Optional ElevenLabs voices through the user's signed-in CLI, with a cost limit, mouth movement and word-accurate captions
 - File check, subtitle export, speech check, upload folder and comparison of saved analytics exports
 - Claude Code skill, documentation, templates and the 32-second example *The Smallest Guard*
+
+[Unreleased]: https://github.com/AnandGutte/code-to-cinema/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/AnandGutte/code-to-cinema/releases/tag/v1.0.0
