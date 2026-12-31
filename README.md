@@ -8,14 +8,30 @@ Code to Cinema is a skill for [Claude Code](https://claude.com/claude-code) and 
 
 *Pictures from [The Smallest Guard](examples/smallest-guard/film.mjs), the 32-second example in this repository. Every picture and every sound in it is calculated by the code you see here.*
 
-## Quick start
+## Installation
 
-You need [Node.js](https://nodejs.org) 20+, FFmpeg and Chrome, Edge or Chromium.
+About ten minutes and 200 MB. You need:
+
+| Program | Get it |
+|---|---|
+| [Node.js](https://nodejs.org) 20 or newer | nodejs.org |
+| FFmpeg | Windows `winget install Gyan.FFmpeg`, macOS `brew install ffmpeg`, Linux `sudo apt install ffmpeg` |
+| Chrome, Edge or Chromium | probably installed already, or `node c2c.mjs setup --browser` |
+| [Claude Code](https://claude.com/claude-code) | needs a paid Claude plan or an API account. The tools also work without it, you then write the film file yourself |
 
 ```
 git clone https://github.com/AnandGutte/code-to-cinema.git
 cd code-to-cinema
 node c2c.mjs setup
+```
+
+`setup` ends with `Ready.` or tells you what is missing. More: [docs/installation.md](docs/installation.md).
+
+## Quick start
+
+Draw the example as a small draft with sound (about half a minute on the laptop [below](#measured)):
+
+```
 node c2c.mjs render smallest-guard --quality draft
 ```
 
@@ -24,6 +40,20 @@ Then open the folder in Claude Code and type:
 > Create a 30-second cinematic Roblox-inspired animation about an underestimated warrior who discovers an unexpected power.
 
 Claude writes the script and shows it to you first, draws a contact sheet, repairs what is wrong, and renders the film. Step by step: [docs/quick-start.md](docs/quick-start.md).
+
+## Examples
+
+**The Smallest Guard**, 32 seconds, is in this repository: [examples/smallest-guard/film.mjs](examples/smallest-guard/film.mjs). `node c2c.mjs sheet smallest-guard` draws its contact sheet, three pictures for every shot. This is where mistakes are found before anything is rendered:
+
+![Contact sheet of The Smallest Guard: twelve shots with three small pictures each](assets/contact-sheet.jpg)
+
+The same film file in wide format:
+
+![Three shots of the example in 16:9: the lava giant, the giant over the small guard, and the shadow behind the guard](assets/wide-format.jpg)
+
+**The Hungry Blade**, 30 seconds, came from the one prompt above, with Claude Code and this toolkit. One picture per second:
+
+![Thirty pictures from The Hungry Blade: an arena of burning swords, a furnace giant, and a small fighter whose dark blade swallows its fire](assets/the-hungry-blade.jpg)
 
 ## What it does
 
@@ -68,6 +98,17 @@ A film is plain data:
 
 The whole language: [docs/film-file.md](docs/film-file.md).
 
+`check` measures the finished file:
+
+```
+  ok    768 pictures, 768 expected
+  ok    no black gaps
+  ok    picture never freezes
+  ok    hard jumps only at cuts and big effects
+  ok    loudness -14.7 LUFS (about -14 is usual)
+  ok    highest peak -1.4 dB
+```
+
 ## Measured
 
 One laptop (Windows 11, 22 threads, RTX 4070 Laptop GPU), the 32-second example in 1080x1920 at 24 pictures per second: contact sheet about 21 s, small draft about 31 s, final film with sound about 72 s. Details: [docs/rendering.md](docs/rendering.md).
@@ -88,9 +129,11 @@ Cost: the engine and its sound are free. Claude Code needs a paid plan or API us
 **Finish:** [rendering](docs/rendering.md) · [quality](docs/quality-assurance.md) · [publishing](docs/publishing.md) · [costs](docs/costs.md)
 **Inside:** [architecture](docs/architecture.md) · [platforms](docs/platforms.md) · [contributing](CONTRIBUTING.md) · [security](SECURITY.md) · [changelog](CHANGELOG.md)
 
-## Films featured in the video tutorial
+## Two films that show the workflow
 
-The tutorial that demonstrates this toolkit also shows two short films. They were **not** made with Code to Cinema. They were made with the original aura-reel skill by Rev AI. Code to Cinema was developed independently and afterwards, and nothing of the films is included here.
+Script first, then pictures, a small draft, repair of single shots, voices and sound, final render, file check: two published short films show this way of working from start to finish.
+
+**Neither film was made with Code to Cinema.** They are older than this toolkit. They were drawn with the engine of the aura-reel skill by Rev AI, together with production code written for the films: characters, sets, effects, voice placement, sound and checks. This repository contains no picture, character or asset of the films.
 
 - **The Sky Is Green**: [YouTube](https://www.youtube.com/shorts/rDoUXG0z-II) · [TikTok](https://www.tiktok.com/@spieler.stories/video/7725410807193799949)
 - **The Last Straw**: [YouTube](https://www.youtube.com/shorts/W9M1u954B50) · [TikTok](https://www.tiktok.com/@spieler.stories/video/7725419448345152782)
