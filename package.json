@@ -1,0 +1,27 @@
+{
+  "name": "code-to-cinema",
+  "version": "1.0.0",
+  "description": "A Claude Code skill and animation engine that turns a story idea into a short cinematic film made of block characters, entirely in code.",
+  "type": "module",
+  "private": true,
+  "license": "Apache-2.0",
+  "author": "Anand Gutte",
+  "repository": { "type": "git", "url": "git+https://github.com/AnandGutte/code-to-cinema.git" },
+  "homepage": "https://github.com/AnandGutte/code-to-cinema#readme",
+  "bugs": { "url": "https://github.com/AnandGutte/code-to-cinema/issues" },
+  "keywords": ["claude-code", "claude-skills", "threejs", "animation", "ffmpeg", "elevenlabs"],
+  "engines": { "node": ">=20" },
+  "bin": { "c2c": "c2c.mjs" },
+  "scripts": {
+    "setup": "node c2c.mjs setup",
+    "doctor": "node c2c.mjs doctor",
+    "test": "node --test tests/unit.test.mjs",
+    "test:render": "node --test tests/render.test.mjs",
+    "audit": "node tests/audit.mjs"
+  },
+  "dependencies": {
+    "@fontsource/lexend": "^5.2.0",
+    "puppeteer-core": "^26.3.0",
+    "three": "^0.188.0"
+  }
+}
