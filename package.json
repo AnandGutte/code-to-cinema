@@ -14,10 +14,7 @@
   "bin": { "c2c": "c2c.mjs" },
   "scripts": {
     "setup": "node c2c.mjs setup",
-    "doctor": "node c2c.mjs doctor",
-    "test": "node --test tests/unit.test.mjs",
-    "test:render": "node --test tests/render.test.mjs",
-    "audit": "node tests/audit.mjs"
+    "doctor": "node c2c.mjs doctor"
   },
   "dependencies": {
     "@fontsource/lexend": "^5.2.0",

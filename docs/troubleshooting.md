@@ -18,4 +18,15 @@ Start with `node c2c.mjs doctor`.
 | nothing made with `voice` | That is on purpose without `--max` |
 | Claude does not know the skill | Open the repository folder itself in Claude Code, not the folder above it |
 
+## Faults in the picture
+
+| You see | Reason | Repair |
+|---|---|---|
+| grey or brown picture | camera inside a wall | other `yaw`, shorter distance, or `lens: 20` |
+| subject behind a torch | set | move the camera to the other side |
+| nobody touches at the hit | distance | move one `place` by 0.3 m, look at `frame <film> <second of the hit>` |
+| face orange or blue | effect light too strong | smaller `power`, `light: { front: 1 }` |
+| sliding feet | speed does not fit the pose | `"linear"`, see [animation](animation.md) |
+| caption over a mouth | subject too low | `up: -0.1` in the camera key |
+
 Still stuck? Open an issue with the output of `doctor`, your system, and the smallest film file that shows the problem. Remove private names and paths first.

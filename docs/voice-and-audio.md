@@ -26,12 +26,11 @@ node c2c.mjs voice my-film plan             free: lines and cost
 node c2c.mjs voice my-film make --max 400   makes only what is missing, never above the limit
 node c2c.mjs place my-film                  timing, mouth movement, word times for captions
 node c2c.mjs render my-film
-node c2c.mjs hear my-film --yes             optional check: does speech recognition still understand every word?
 ```
 
 A line is stored under a checksum of text, voice and settings. The same line is never paid for twice; a changed word costs only that line.
 
-- `hear` uploads the mix to ElevenLabs and costs a few credits, so it runs only with `--yes`
+- `voice` sends your lines to ElevenLabs. Everything else stays on your computer
 - Rights to publish depend on your ElevenLabs plan. Read their terms. Do not clone a voice without the person's permission
 - If a word is not understood, the reason is nearly always an effect on top of it. Move the effect by 0.2 s
 

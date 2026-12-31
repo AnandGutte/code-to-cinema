@@ -18,7 +18,7 @@ You write one file, `films/<name>/film.mjs`. The engine draws it. Every command 
 7. **Voices only if the user wants them.** They cost money. Run `voice <name> plan`, tell the user the number of credits, and wait for a yes before `voice <name> make --max <credits>`. Then `place <name>`. Never ask for a key, never read or print one.
 8. **Final:** `render <name>` draws picture and sound. Usually one to five minutes: run it in the foreground with a timeout of ten minutes, and do not end your turn before it has finished. It keeps finished shots, so after a change it draws only what changed. If it stops for any reason, run it again and it continues.
 9. **Check:** `check <name>`. Report what it says, also the bad news. Then ask the user to watch the film once with sound: measurements do not see a wrong hand.
-10. `package <name>` makes a folder ready for an upload. It never uploads. Do not publish anything yourself.
+10. `captions <name>` writes a subtitle file if the user wants one. Do not publish anything yourself.
 
 ## How to work without friction
 
@@ -56,4 +56,4 @@ Block characters with simple hands, no lip shapes (the mouth opens with the voic
 
 ## More
 
-[storytelling](../../../docs/storytelling.md) · [characters](../../../docs/characters.md) · [animation](../../../docs/animation.md) · [camera and lighting](../../../docs/camera-and-lighting.md) · [combat and effects](../../../docs/combat-and-effects.md) · [voice and audio](../../../docs/voice-and-audio.md) · [rendering](../../../docs/rendering.md) · [quality](../../../docs/quality-assurance.md) · [troubleshooting](../../../docs/troubleshooting.md)
+[characters](../../../docs/characters.md) · [animation](../../../docs/animation.md) · [camera and lighting](../../../docs/camera-and-lighting.md) · [combat and effects](../../../docs/combat-and-effects.md) · [voice and audio](../../../docs/voice-and-audio.md) · [rendering](../../../docs/rendering.md) · [troubleshooting](../../../docs/troubleshooting.md)

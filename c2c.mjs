@@ -15,17 +15,14 @@ const COMMANDS = {
   sound: ["sound.mjs", "sound", "effects, ambience, music and voices in one mix"],
   render: ["render.mjs", "render", "draw the film; finished shots are kept and reused"],
   captions: ["captions.mjs", "captions", "subtitle file (.srt)"],
-  hear: ["hear.mjs", "hear", "check with speech recognition that words survive the mix (optional, paid)"],
   check: ["check.mjs", "check", "test a finished film file"],
-  package: ["package.mjs", "pack", "folder with everything for an upload; never uploads"],
-  compare: ["compare.mjs", "compare", "compare two analytics exports you saved yourself"],
 };
 
 const [name, ...rest] = process.argv.slice(2);
 if (!name || name === "help" || name === "--help") {
   console.log("Code to Cinema\n\n  node c2c.mjs <command> <film> [options]\n");
   for (const [k, [, , text]] of Object.entries(COMMANDS)) console.log(`  ${k.padEnd(10)} ${text}`);
-  console.log("\nA film is a folder with a film.mjs, or its name inside films/ or examples/. See docs/quick-start.md.");
+  console.log("\nA film is a folder with a film.mjs, or its name inside films/ or examples/. See README.md.");
 } else {
   try {
     if (!COMMANDS[name]) throw new UserError(`Unknown command "${name}". See: node c2c.mjs help`);
