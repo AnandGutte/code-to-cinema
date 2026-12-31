@@ -119,7 +119,7 @@ Cost: the engine and its sound are free. Claude Code needs a paid plan or API us
 
 - A block style with simple hands. No lip shapes, cloth simulation or water
 - Claude's first version of a film needs a few rounds of repair. Checks measure files, they do not judge a story
-- Rendering is tested on Windows 11. On Linux only the unit tests have run, macOS is prepared but not tested, see [docs/platforms.md](docs/platforms.md)
+- Rendering is tested on Windows 11. **Rendering on Linux and macOS is not yet fully verified**, on Linux only the unit tests have run, see [docs/platforms.md](docs/platforms.md)
 - Without a graphics card it works, but slowly
 
 ## Documentation
