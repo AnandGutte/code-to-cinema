@@ -88,6 +88,13 @@ Cost: the engine and its sound are free. Claude Code needs a paid plan or API us
 **Finish:** [rendering](docs/rendering.md) · [quality](docs/quality-assurance.md) · [publishing](docs/publishing.md) · [costs](docs/costs.md)
 **Inside:** [architecture](docs/architecture.md) · [platforms](docs/platforms.md) · [contributing](CONTRIBUTING.md) · [security](SECURITY.md) · [changelog](CHANGELOG.md)
 
+## Films featured in the video tutorial
+
+The tutorial that demonstrates this toolkit also shows two short films. They were **not** made with Code to Cinema. They were made with the original aura-reel skill by Rev AI. Code to Cinema was developed independently and afterwards, and nothing of the films is included here.
+
+- **The Sky Is Green**: [YouTube](https://www.youtube.com/shorts/rDoUXG0z-II) · [TikTok](https://www.tiktok.com/@spieler.stories/video/7725410807193799949)
+- **The Last Straw**: [YouTube](https://www.youtube.com/shorts/W9M1u954B50) · [TikTok](https://www.tiktok.com/@spieler.stories/video/7725419448345152782)
+
 ## Inspiration
 
 **aura-reel** by **Rev AI** ([video](https://www.youtube.com/watch?v=dGNWj5YkXU4)) showed that a complete reel can be made in code with Claude. Code to Cinema was written independently and contains nothing from it. More in [ATTRIBUTION.md](ATTRIBUTION.md).
