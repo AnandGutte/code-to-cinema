@@ -16,9 +16,15 @@ You write one file, `films/<name>/film.mjs`. The engine draws it. Every command 
 5. **Repair in small rounds.** Change the shots that are wrong and run `sheet <name> --shots a,b`. Three to six rounds are normal.
 6. **Draft in motion:** `render <name> --quality draft`. Take a strip of the action shots and check movement, timing and slow motion: `ffmpeg -ss <from> -t 3 -i <draft> -vf "fps=6,scale=200:-2,tile=9x2" -frames:v 1 strip.jpg`
 7. **Voices only if the user wants them.** They cost money. Run `voice <name> plan`, tell the user the number of credits, and wait for a yes before `voice <name> make --max <credits>`. Then `place <name>`. Never ask for a key, never read or print one.
-8. **Final:** `render <name>` draws picture and sound. It keeps finished shots, so after a change it draws only what changed. If it stops for any reason, run it again and it continues.
+8. **Final:** `render <name>` draws picture and sound. Usually one to five minutes: run it in the foreground with a timeout of ten minutes, and do not end your turn before it has finished. It keeps finished shots, so after a change it draws only what changed. If it stops for any reason, run it again and it continues.
 9. **Check:** `check <name>`. Report what it says, also the bad news. Then ask the user to watch the film once with sound: measurements do not see a wrong hand.
 10. `package <name>` makes a folder ready for an upload. It never uploads. Do not publish anything yourself.
+
+## How to work without friction
+
+- Write `film.mjs` and `story.md` with the file tools, not with shell redirection. Run one `node c2c.mjs …` command per call.
+- Everything you may use is listed in `docs/film-file.md`, `docs/characters.md`, `docs/animation.md`, `docs/combat-and-effects.md` and `docs/camera-and-lighting.md`. Read these five once. The engine's source is only needed for new poses, effects or props.
+- Repairs go straight into `film.mjs`. No helper scripts.
 
 ## Story that holds
 
