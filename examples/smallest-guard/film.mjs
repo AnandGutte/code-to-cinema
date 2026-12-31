@@ -12,7 +12,7 @@ export default {
 
   cast: {
     nib: { height: 1.15, build: "small", skin: "#d9a066", hair: "short", hairColor: "#5b3420", top: "#2f6f73", trim: "#e0b45c", legs: "#3a3f4b", boots: "#4b2f1f", scarf: "#e8c15a", hat: "kettle", prop: { type: "lantern", color: "#ffc36b" }, caption: "#8fe9ff", voice: "small, dry, unhurried" },
-    bram: { height: 2.05, build: "broad", skin: "#c98a5e", hair: "none", top: "#6b2f38", tabard: "#a8434a", legs: "#2e2a2c", hat: "helm", pads: true, cape: "#5a2630", prop: { type: "spear" }, caption: "#ffb0a0", voice: "loud, proud" },
+    rolf: { height: 2.05, build: "broad", skin: "#c98a5e", hair: "none", top: "#6b2f38", tabard: "#a8434a", legs: "#2e2a2c", hat: "helm", pads: true, cape: "#5a2630", prop: { type: "spear" }, caption: "#ffb0a0", voice: "loud, proud" },
     oda: { height: 1.95, build: "standard", skin: "#8a5a3c", hair: "bun", hairColor: "#1d1412", top: "#6b2f38", tabard: "#a8434a", legs: "#2e2a2c", pads: true, prop: { type: "spear" }, caption: "#ffb0a0" },
     finn: { height: 2.0, build: "standard", skin: "#edc39a", hair: "none", top: "#6b2f38", tabard: "#a8434a", legs: "#2e2a2c", hat: "helm", pads: true, prop: { type: "spear" }, caption: "#ffb0a0" },
     brute: { kind: "golem", height: 8.4, color: "#4b4442", heat: "#ff5a1c", caption: "#ff8a4a", voice: "very deep, slow" },
@@ -22,7 +22,7 @@ export default {
   shots: [
     { id: "gate", dur: 2.7, music: 0.3,
       camera: [{ t: 0, on: [0.4, 1.5, -2.6], height: 2, size: 2.0, yaw: 16, pitch: 4, lens: 32 }, { t: 2.7, on: [1.1, 1.2, -2.4], height: 2, size: 1.55, yaw: 8, pitch: 2, lens: 32 }],
-      actors: { bram: { place: [-2.3, -2.6, 0], pose: "guard" }, oda: { place: [-0.8, -2.6, 0], pose: "guard" }, finn: { place: [0.7, -2.6, 0], pose: "guard" }, nib: { place: [2.0, -2.3, 0], pose: "attention", face: "calm" } },
+      actors: { rolf: { place: [-2.3, -2.6, 0], pose: "guard" }, oda: { place: [-0.8, -2.6, 0], pose: "guard" }, finn: { place: [0.7, -2.6, 0], pose: "guard" }, nib: { place: [2.0, -2.3, 0], pose: "attention", face: "calm" } },
       fx: [mist, { type: "air", kind: "fireflies", amount: 0.5 }], light: { front: 0.7 },
       say: [{ who: "narrator", at: 0.15, text: "Four guards protect the north gate." }] },
 
@@ -37,7 +37,7 @@ export default {
       actors: { brute: { place: [[0, [0.5, 27, 180]], [1.9, [0.3, 23, 180]]], pose: "stomp" } },
       shake: [[0, 0.1], [0.5, 0.9], [0.8, 0.2], [1.35, 1.2], [1.9, 0.3]],
       fx: [{ type: "debris", mode: "hop", on: [0, 0, 3], spread: 3, count: 110, size: 0.55 }, giant.embers, { ...mist, amount: 1.4 }], light: { rim: 1.4 },
-      say: [{ who: "bram", at: 0.75, text: "What... is that?" }] },
+      say: [{ who: "rolf", at: 0.75, text: "What... is that?" }] },
 
     { id: "giant", dur: 2.6, music: 0.6,
       camera: [{ t: 0, on: "brute.feet", size: 0.5, yaw: 16, pitch: 2, up: 0.3, lens: 20 }, { t: 1.4, on: "brute.chest", size: 0.95, yaw: 12, pitch: -24, lens: 20, wide: { size: 1.3 } }, { t: 2.6, on: "brute.head", size: 0.6, yaw: 8, pitch: -26, lens: 20, wide: { size: 0.95, pitch: -18 } }],
@@ -48,7 +48,7 @@ export default {
 
     { id: "run-away", dur: 1.9, music: 0.55,
       camera: [{ t: 0, on: [0.6, 1.1, 0.5], height: 2, size: 1.75, yaw: 6, pitch: -4, lens: 28 }, { t: 1.9, on: [1.9, 0.8, -1.8], height: 2, size: 1.0, yaw: 10, pitch: -2, lens: 32 }],
-      actors: { bram: { place: [[0, [-1.2, -2.2, 10]], [1.5, [-3.6, 6.5, -20], "linear"]], pose: "panic", face: "shock" }, oda: { place: [[0, [0.2, -2.6, 20]], [1.7, [4.6, 6, 38], "linear"]], pose: "run", face: "shock" }, finn: { place: [[0, [0.9, -3.2, -6]], [1.8, [-0.2, 4.6, -12], "linear"]], pose: "panic", face: "shock", phase: 0.4 }, nib: { place: [2.0, -2.3, 0], pose: "attention", face: "bored", look: [[0, [0, 0]], [0.6, [-24, -6]], [1.3, [10, -10]]] } },
+      actors: { rolf: { place: [[0, [-1.2, -2.2, 10]], [1.5, [-3.6, 6.5, -20], "linear"]], pose: "panic", face: "shock" }, oda: { place: [[0, [0.2, -2.6, 20]], [1.7, [4.6, 6, 38], "linear"]], pose: "run", face: "shock" }, finn: { place: [[0, [0.9, -3.2, -6]], [1.8, [-0.2, 4.6, -12], "linear"]], pose: "panic", face: "shock", phase: 0.4 }, nib: { place: [2.0, -2.3, 0], pose: "attention", face: "bored", look: [[0, [0, 0]], [0.6, [-24, -6]], [1.3, [10, -10]]] } },
       fx: [mist, { type: "dust", on: [0, 0, 0], size: 0.9, spread: 0.9 }], light: { front: 0.9 },
       say: [{ who: "finn", at: 0.08, dur: 0.45, hold: 0.25, text: "Not us!" }] },
 
@@ -94,8 +94,8 @@ export default {
 
     { id: "night-shift", dur: 3.4, music: 0.12,
       camera: [{ t: 0, on: [1.6, 0.85, -2.3], height: 1.9, size: 1.45, yaw: -4, pitch: 0, lens: 40 }, { t: 3.4, on: [1.75, 0.85, -2.3], height: 1.9, size: 1.2, yaw: 2, pitch: -1, lens: 40 }],
-      actors: { nib: { place: [2.15, -2.3, -8], pose: [[0, "one_finger"], [0.5, "attention", 0.4], [1.9, "shrug", 0.3]], face: [[0, "calm"], [1.8, "soft_smile"]], look: [[0, [0, 0]], [0.9, [-34, -14]]] }, bram: { place: [[0, [-0.4, -2.9, 40]], [0.8, [0.75, -2.7, 30]]], pose: [[0, "walk"], [0.8, "cower", 0.3]], face: "worried", look: [[0, [0, 0]], [0.9, [16, 12]]] }, shade: { place: [2.2, -5.9, 0], flat: true, pose: "attention", scale: 0.17, power: 0, face: [[0, "closed"], [2.5, "smug"]], alpha: 0.8 } },
+      actors: { nib: { place: [2.15, -2.3, -8], pose: [[0, "one_finger"], [0.5, "attention", 0.4], [1.9, "shrug", 0.3]], face: [[0, "calm"], [1.8, "soft_smile"]], look: [[0, [0, 0]], [0.9, [-34, -14]]] }, rolf: { place: [[0, [-0.4, -2.9, 40]], [0.8, [0.75, -2.7, 30]]], pose: [[0, "walk"], [0.8, "cower", 0.3]], face: "worried", look: [[0, [0, 0]], [0.9, [16, 12]]] }, shade: { place: [2.2, -5.9, 0], flat: true, pose: "attention", scale: 0.17, power: 0, face: [[0, "closed"], [2.5, "smug"]], alpha: 0.8 } },
       fx: [mist, { type: "air", kind: "embers", amount: 0.6 }], light: { front: 1.0 },
-      say: [{ who: "bram", at: 0.35, text: "What was that?!" }, { who: "nib", at: 1.8, text: "The night shift." }] },
+      say: [{ who: "rolf", at: 0.35, text: "What was that?!" }, { who: "nib", at: 1.8, text: "The night shift." }] },
   ],
 };
